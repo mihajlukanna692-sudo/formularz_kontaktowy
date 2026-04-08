@@ -9,7 +9,7 @@ body {
     background: linear-gradient(135deg, #4e4e82, #1e1e2f);
 }
 
-/* Wyśrodkowanie */
+
 .container {
     display: flex;
     justify-content: center;
@@ -17,7 +17,7 @@ body {
     height: 100vh;
 }
 
-/* Karta formularza */
+
 .formularz {
     width: 400px;
     padding: 40px;
@@ -27,14 +27,12 @@ body {
     box-shadow: 0 8px 30px rgba(0,0,0,0.3);
 }
 
-/* Nagłówek */
 h2 {
     text-align: center;
     color: #fff;
     margin-bottom: 25px;
 }
 
-/* Pola input */
 .input {
     position: relative;
     margin-bottom: 25px;
@@ -52,7 +50,6 @@ h2 {
     font-size: 16px;
 }
 
-/* Label animowany */
 .input label {
     position: absolute;
     left: 0;
@@ -71,7 +68,6 @@ h2 {
     color: #fff;
 }
 
-/* Przycisk */
 input[type="submit"] {
     width: 100%;
     padding: 12px;
@@ -88,7 +84,6 @@ input[type="submit"]:hover {
     background: #ddd;
 }
 
-/* Link */
 a {
     display: block;
     margin-top: 15px;
